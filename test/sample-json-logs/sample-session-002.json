@@ -1,0 +1,54 @@
+{
+  "sessionId": "sess_002",
+  "roomId": "OR_02",
+  "patient": {
+    "id": "p002",
+    "name": "李四",
+    "gender": "FEMALE",
+    "age": 38,
+    "bedNumber": "Ward-305",
+    "diagnosis": "子宫肌瘤"
+  },
+  "surgery": {
+    "id": "sur_002",
+    "name": "腹腔镜子宫切除术",
+    "surgeryType": "腹腔镜",
+    "surgeonId": "doc_002",
+    "surgeonName": "赵主任",
+    "anesthesiologistId": "anes_002",
+    "anesthesiologistName": "刘麻醉",
+    "estimatedDuration": 120
+  },
+  "status": "ANESTHESIA_RECOVERING",
+  "scheduledStartTime": "2024-01-15T09:00:00Z",
+  "actualStartTime": "2024-01-15T09:05:00Z",
+  "endTime": "2024-01-15T11:00:00Z",
+  "isEmergency": false,
+  "events": [
+    {
+      "type": "STATUS_CHANGE",
+      "timestamp": "2024-01-15T09:00:00Z",
+      "description": "患者入室"
+    },
+    {
+      "type": "STATUS_CHANGE",
+      "timestamp": "2024-01-15T09:05:00Z",
+      "description": "麻醉诱导开始"
+    },
+    {
+      "type": "STATUS_CHANGE",
+      "timestamp": "2024-01-15T09:30:00Z",
+      "description": "手术开始"
+    },
+    {
+      "type": "STATUS_CHANGE",
+      "timestamp": "2024-01-15T11:00:00Z",
+      "description": "手术结束"
+    },
+    {
+      "type": "STATUS_CHANGE",
+      "timestamp": "2024-01-15T11:15:00Z",
+      "description": "麻醉复苏中"
+    }
+  ]
+}

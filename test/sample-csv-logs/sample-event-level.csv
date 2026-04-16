@@ -1,0 +1,7 @@
+session_id,room_id,patient_id,patient_name,event_type,timestamp,description,operator_id
+sess_csv_002,OR_05,p008,p008_name,EVENT,2024-01-15T09:00:00Z,患者入室,nurse_007
+sess_csv_002,OR_05,p008,p008_name,ANESTHESIA_START,2024-01-15T09:10:00Z,开始麻醉诱导,anes_003
+sess_csv_002,OR_05,p008,p008_name,ANESTHESIA_END,2024-01-15T09:30:00Z,麻醉诱导完成,anes_003
+sess_csv_002,OR_05,p008,p008_name,SURGERY_START,2024-01-15T09:35:00Z,手术刀切入,doc_004
+sess_csv_002,OR_05,p008,p008_name,SURGERY_END,2024-01-15T10:30:00Z,手术完成,doc_004
+sess_csv_002,OR_05,p008,p008_name,PATIENT_OUT,2024-01-15T11:00:00Z,患者离开手术室,nurse_007

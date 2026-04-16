@@ -1,0 +1,2 @@
+session_id,room_id,patient_id,patient_name,patient_gender,patient_age,patient_bed,diagnosis,surgery_id,surgery_name,surgery_type,surgeon_id,surgeon_name,anesthesiologist_id,anesthesiologist_name,circulating_nurse,scrub_nurse,surgery_level,estimated_duration,status,scheduled_start,actual_start,is_emergency,notes
+sess_csv_001,OR_03,p007,王五,MALE,58,ICU-202,胃癌晚期,surg_007,腹腔镜胃癌根治术,腹腔镜,doc_003,张主任,anes_002,赵麻醉,nurse_005,nurse_006,2,120,SURGERY_IN_PROGRESS,2024-01-15T08:00:00Z,2024-01-15T08:15:00Z,false,患者术中生命体征平稳

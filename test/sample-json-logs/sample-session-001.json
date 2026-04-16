@@ -1,0 +1,85 @@
+{
+  "sessionId": "sess_001",
+  "roomId": "OR_01",
+  "patient": {
+    "id": "p001",
+    "name": "张三",
+    "gender": "MALE",
+    "age": 45,
+    "bedNumber": "ICU-101",
+    "admissionDate": "2024-01-10T00:00:00Z",
+    "diagnosis": "胆囊结石伴急性胆囊炎"
+  },
+  "surgery": {
+    "id": "sur_001",
+    "name": "腹腔镜胆囊切除术",
+    "surgeryType": "腹腔镜",
+    "surgeonId": "doc_001",
+    "surgeonName": "李主任",
+    "anesthesiologistId": "anes_001",
+    "anesthesiologistName": "王麻醉",
+    "circulatingNurseId": "nurse_001",
+    "scrubNurseId": "nurse_002",
+    "surgeryLevel": 2,
+    "estimatedDuration": 90,
+    "incisionGrade": "II"
+  },
+  "status": "SURGERY_IN_PROGRESS",
+  "scheduledStartTime": "2024-01-15T08:00:00Z",
+  "actualStartTime": "2024-01-15T08:10:00Z",
+  "isEmergency": false,
+  "notes": "患者术中生命体征平稳",
+  "events": [
+    {
+      "id": "evt_001",
+      "type": "PATIENT_IN",
+      "timestamp": "2024-01-15T08:00:00Z",
+      "description": "患者进入手术室",
+      "operatorId": "nurse_001"
+    },
+    {
+      "id": "evt_002",
+      "type": "ANESTHESIA_START",
+      "timestamp": "2024-01-15T08:10:00Z",
+      "description": "开始麻醉诱导",
+      "operatorId": "anes_001"
+    },
+    {
+      "id": "evt_003",
+      "type": "ANESTHESIA_END",
+      "timestamp": "2024-01-15T08:25:00Z",
+      "description": "麻醉诱导完成",
+      "operatorId": "anes_001"
+    },
+    {
+      "id": "evt_004",
+      "type": "SURGERY_START",
+      "timestamp": "2024-01-15T08:30:00Z",
+      "description": "手术刀切入",
+      "operatorId": "doc_001"
+    }
+  ],
+  "statusHistory": [
+    {
+      "status": "SCHEDULED",
+      "timestamp": "2024-01-14T15:00:00Z",
+      "operator": "system"
+    },
+    {
+      "status": "PATIENT_IN",
+      "timestamp": "2024-01-15T08:00:00Z",
+      "operator": "nurse_001"
+    },
+    {
+      "status": "ANESTHESIA_INDUCING",
+      "timestamp": "2024-01-15T08:10:00Z",
+      "operator": "anes_001"
+    },
+    {
+      "status": "SURGERY_IN_PROGRESS",
+      "timestamp": "2024-01-15T08:30:00Z",
+      "operator": "doc_001",
+      "reason": "手术刀切入"
+    }
+  ]
+}
